@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucky Draw</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Lucky Draw Registration</h1>
+        <form id="registration-form">
+            <input type="text" id="name" name="name" placeholder="Name" required>
+            <input type="date" id="dob" name="dob" placeholder="Date of Birth" required>
+            <input type="text" id="city" name="city" placeholder="City" required>
+            <input type="email" id="email" name="email" placeholder="Email" required>
+            <button type="submit">Register</button>
+        </form>
+        <p id="form-message"></p>
+        
+        <div class="winner-section">
+            <button id="pick-winner-btn">Pick a Winner</button>
+            <div id="winner-display" style="display:none;">
+                <h2>Winner of Giveaway</h2>
+                <p id="winner-name"></p>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

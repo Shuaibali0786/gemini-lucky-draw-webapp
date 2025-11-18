@@ -1,0 +1,72 @@
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 500px;
+}
+
+h1, h2 {
+    margin-bottom: 1rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+input {
+    padding: 0.8rem;
+    border-radius: 5px;
+    border: 1px solid #555;
+    background-color: #333;
+    color: #fff;
+    font-size: 1rem;
+}
+
+button {
+    padding: 0.8rem;
+    border-radius: 5px;
+    border: none;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#pick-winner-btn {
+    margin-top: 2rem;
+    background-color: #28a745;
+}
+
+#pick-winner-btn:hover {
+    background-color: #218838;
+}
+
+#winner-display {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border: 1px solid #28a745;
+    border-radius: 5px;
+}
+
+#form-message {
+    margin-top: 1rem;
+    font-size: 1rem;
+}
